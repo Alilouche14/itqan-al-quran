@@ -1,6 +1,6 @@
-# Itqan al Quran
+# Itqan Al Qur'an - Muraaja'a
 
-Politique de confidentialité de l'application Android **Itqan al Quran**.
+Politique de confidentialité de l'application Android **Itqan Al Qur'an - Muraaja'a**.
 
 - [Français](fr.md)
 - [English](en.md)

@@ -1,8 +1,8 @@
-# Itqan al Quran Privacy Policy
+# Itqan Al Qur'an - Muraaja'a Privacy Policy
 
-Last updated: 18 November 2026
+Last updated: 24 November 2026
 
-Itqan al Quran (technical identifier: com.alilouche.itqanalquran) is a free app that helps you memorize the Quran, with no ads, no account and no analytics. This page explains, plainly, what data the app uses, where it goes and how to delete it.
+Itqan Al Qur'an - Muraaja'a (technical identifier: com.alilouche.itqanalquran) is a free app that helps you memorize the Quran, with no ads, no account and no analytics. This page explains, plainly, what data the app uses, where it goes and how to delete it.
 
 ## In short
 - Your data stays on your phone. The app sends it to no one.
@@ -22,9 +22,9 @@ Retention: as long as you keep the app. Deletion: the trash in My recordings and
 The microphone is used only when you start a practice or a recording. A recording can continue with the screen off, with a visible notification, until you stop it. The microphone is never turned on without your knowledge. You can revoke the permission at any time in Android settings.
 
 ## Voice and speech recognition
-To check your recitation, Itqan al Quran uses Android speech recognition (SpeechRecognizer). It depends on your phone:
+To check your recitation, Itqan Al Qur'an - Muraaja'a uses Android speech recognition (SpeechRecognizer). It depends on your phone:
 - if the engine installed on the device supports Arabic, transcription can happen without a network;
-- otherwise (the case on some models), Android switches to Google's online service: the audio of your recitation is then sent to Google to be transcribed. This processing is covered by Google's privacy policy (policies.google.com/privacy). Itqan al Quran has no control over that service and receives only the recognized text, processed on your phone.
+- otherwise (the case on some models), Android switches to Google's online service: the audio of your recitation is then sent to Google to be transcribed. This processing is covered by Google's privacy policy (policies.google.com/privacy). Itqan Al Qur'an - Muraaja'a has no control over that service and receives only the recognized text, processed on your phone.
 If you do not want this sharing, do not start voice checking: the rest of the app works without it. To erase what Google may have kept, use your Google account (myactivity.google.com) and the phone's voice settings.
 
 ## Network access
@@ -32,7 +32,8 @@ The internet is used to:
 - download recitation audio from EveryAyah (everyayah.com): like any download, these requests reveal your IP address to that service; no app identifier is attached;
 - online speech recognition as described above, depending on your phone;
 - download, only if you ask, translations and tafsir from QuranEnc (quranenc.com);
-- download, only if you ask, the harakat check model from Hugging Face (huggingface.co).
+- download, only if you ask, the harakat check model from Hugging Face (huggingface.co);
+- play the morning and evening adhkar, only when you tap the listen button of a dhikr: the audio is streamed from hisnmuslim.com or mp3quran.net without being saved on the phone.
 These downloads reveal your IP address to the service concerned; no identifier or personal data is attached. Afterwards this content works offline.
 
 ## External links
@@ -42,13 +43,13 @@ The Institutes page offers links (Instagram, YouTube, WhatsApp, Telegram, websit
 Reminders are created on your phone, without a server. You can turn them off in the app or in Android.
 
 ## No tracking, no ads, no account
-Itqan al Quran contains no ads, no analytics or crash-reporting tools and no advertising ID. No account is created. We do not sell or share data.
+Itqan Al Qur'an - Muraaja'a contains no ads, no analytics or crash-reporting tools and no advertising ID. No account is created. We do not sell or share data.
 
 ## Content sources
 Quran text: Tanzil (tanzil.net, CC BY 3.0, unmodified). Page fonts: Quran Foundation. Audio: EveryAyah. Translations and hadiths: published sources, credited in the app.
 
 ## Children
-Itqan al Quran is intended for people aged 13 and over. We do not knowingly collect data from children under 13. A parent who lets a younger child use it should know that voice checking may send their voice to Google (see above) and may choose not to enable it.
+Itqan Al Qur'an - Muraaja'a is intended for people aged 13 and over. We do not knowingly collect data from children under 13. A parent who lets a younger child use it should know that voice checking may send their voice to Google (see above) and may choose not to enable it.
 
 ## Your rights
 Since your data is on your phone, you can view and delete it yourself. For any question or request, write to us.
